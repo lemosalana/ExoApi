@@ -1,0 +1,6 @@
+@ExoApi.API_HostAddress = http://localhost:5291
+
+GET {{ExoApi.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
