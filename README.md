@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 EXOAPI // GERENCIAMENTO DE PROJETOS
+# EXOAPI // GERENCIAMENTO DE PROJETOS
 
 **API RESTful desenvolvida em .NET 8 para gerenciamento de Livros e Usuários, com autenticação JWT e arquitetura em camadas.**
 
