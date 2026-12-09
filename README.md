@@ -14,9 +14,8 @@
 
 ## 00 // OBJETIVO
 
-Desenvolver a API do aplicativo **ExoApi**, disponibilizando os recursos para leitura, escrita, atualização e deleção de projetos, garantindo a segurança das informações através de autenticação via token (JWT).
+Desenvolver a API do aplicativo **ExoApi**, disponibilizando os recursos para leitura, escrita, atualização e remoção de projetos, garantindo a segurança das informações através de autenticação via token (JWT).
 
-**Principais Entregas:**
 - Arquitetura em Camadas (Domain, Infrastructure, Application, API).
 - Entity Framework Core para manipulação do banco de dados SQL Server.
 - Autenticação e Autorização restringindo rotas de exclusão.
@@ -46,14 +45,14 @@ A solução foi dividida em 4 projetos para manter o código limpo e organizado:
 
 ## 02 // ENDPOINTS DA API
 
-### 📚 Livros
+### Livros
 - `GET /api/livros` - Lista todos os livros.
 - `GET /api/livros/{id}` - Busca um livro por ID.
 - `POST /api/livros` - Cadastra um novo livro.
 - `PUT /api/livros/{id}` - Atualiza um livro existente.
 - `DELETE /api/livros/{id}` - Exclui um livro. **(Requer Autenticação)**
 
-### 👤 Usuários
+### Usuários
 - `POST /api/usuarios/login` - Valida credenciais e retorna o Token JWT.
 
 ---
